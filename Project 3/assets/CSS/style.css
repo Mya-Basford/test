@@ -1,0 +1,109 @@
+*{
+    box-sizing: border-box;
+}
+
+.clearfix::after {
+  content: "";
+  clear: both;
+  display: table;
+}
+
+body{
+font-family: Georgia, 'Times New Roman', Times, serif;
+}
+
+header::after {
+  content: "";
+  display: table;
+  clear: both;
+}
+
+header{
+    width: 800px;
+    margin:auto;
+}
+
+h2{
+    letter-spacing: 0.25em;
+    text-transform: uppercase;
+}
+
+h1{
+font-size: 1.25em;
+float: left;
+margin: 0;
+letter-spacing: 0.75em;
+text-transform: uppercase;
+}
+
+figure{
+    background-image: url(../images/banner-1.jpg);
+    background-size:cover;
+    height: 363px;
+    margin:0;
+}
+
+
+nav li{
+float:right;
+padding: 10px;
+list-style: none;
+margin-bottom: 10px;
+}
+
+a{
+    text-decoration: none;
+    color: black;
+    font-weight: bold;
+    font-size: .85em;
+}
+
+a:hover{
+    color:#838c55;
+}
+
+img{
+
+}
+
+aside{
+padding: 75px 0px 50px 0px;
+max-width: 800px;
+margin:auto;
+}
+
+main{
+background-image: url(../images/dots-1.png);
+}
+
+h2{
+font-size: 1.125em;
+line-height: .25;
+margin-bottom:0;
+}
+
+section{
+    margin-bottom: 10px;
+}
+
+#macaron{
+    float:right;
+    width:238px;
+    padding-left: 25px;
+    padding-bottom:20px;
+    margin:0px;
+}
+
+span{
+font-weight: lighter;
+}
+
+footer{
+background-color: black;
+font-size: .5em;
+color: #999999;
+padding: 10px;
+letter-spacing: 0.25em;
+text-align: center;
+font-weight: bold;
+}
